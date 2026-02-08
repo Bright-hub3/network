@@ -1,0 +1,254 @@
+
+
+body {
+      background-color: #f7f2f2;
+
+}
+.navbar {
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04); */
+}
+
+/* Container */
+.container-3 {
+    margin-top: 20px;
+  /* max-width: 900px; */
+  /* padding: 2rem 1rem; */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* border: 1px solid black; */
+}
+
+h2 {
+  font-weight: bold;
+  font-size: 32px;
+  color: #2c254d;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs grid */
+.mnemonic-input {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 20px;
+  margin-top: 2rem;
+}
+
+.mnemonic-input input {
+  height: 50px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  /* background-color: #a799f3; */
+  color: #2c254d;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.nav-link {
+  font-weight: bold;
+}
+
+textarea {
+  background-color: #eae3ff;
+}
+
+.info-boxxx {
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.mnemonic-input input::placeholder {
+  color: #2c254d;
+  opacity: 0.7;
+}
+
+/* Checkbox */
+.checkbox {
+  margin: 20px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Info Box */
+.info-box {
+  font-size: 14px;
+  color: #2c254d;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 12px;
+  border-radius: 8px;
+  margin: 25px 0;
+  background-color: #fff;
+}
+
+/* Button */
+.button-a {
+  margin-top: 20px;
+}
+
+.button-a button {
+  background-color: #a799f3;
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.button-a button:hover {
+  background-color: #362c55;
+  color: #fff;
+}
+  section {
+      font-family: Arial, sans-serif;
+      margin: 10px;
+    }
+
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    textarea {
+      width: 300px;
+      height: 100px;
+      padding: 10px;
+      font-size: 14px;
+      border: 1px solid #000;
+      border-radius: 6px;
+      resize: none;
+      color: #333;
+    }
+
+    textarea::placeholder {
+      color: #362c55;
+    }
+
+   section label {
+    font-weight: bold;
+   }
+
+   .nav-item {
+    background-color: #a18dff;
+    font-weight: bold;
+   }
+
+   .learn-more {
+    font-weight: bold;
+   }
+   .info-box {
+    font-weight: bold;
+   }
+
+   .forminput-1 {
+    /* background-color: red; */
+   }
+
+   .btn {
+  padding: 12px 24px;
+  border: 3px solid #a18dff;
+  background: transparent;
+  color: #362c55;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+  border-radius: 20px;
+  transition: color 0.3s ease;
+  margin: 50px;
+  width: 250px;
+  margin-left: 30px;
+}
+
+
+.btn-slide::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0;
+  width: 0%; height: 100%;
+  z-index: -1;
+  transition: width 0.3s ease;
+}
+
+  .slider-track {
+  width: 200px;
+  height: 4px;
+  background-color: #eae3ff; /* Blue-purple */
+  border-radius: 2px;
+  position: relative;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  background-color: #362c55;
+  border-radius: 50%;
+  position: absolute;
+  top: -4px;
+  animation: moveDot 2s infinite ease-in-out;
+}
+
+@keyframes moveDot {
+  0% { left: 0%; }
+  50% { left: calc(100% - 12px); }
+  100% { left: 0%; }
+}
+
+.btn {
+  padding: 12px 24px;
+  border: 2px solid #007bff;
+  background: transparent;
+  color: #007bff;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s ease;
+}
+
+.btn-slide::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0;
+  width: 0%; height: 100%;
+  background: #007bff;
+  z-index: -1;
+  transition: width 0.3s ease;
+}
+
+.btn-slide:hover {
+  color: white;
+}
+.btn-slide:hover::before {
+  width: 100%;
+}
+
+.button-3 button {
+  color: red;
+}
+/* Responsive tweaks */
+
+@media (max-width: 768px) {
+  .checkbox {
+    font-size: 11px;
+  }
+  .info-box {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  h2 {
+    font-size: 20px;
+  }
+}

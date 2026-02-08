@@ -1,0 +1,34 @@
+header {
+    background-color: #f7f2f2;
+}  
+
+body {
+    background-color: #f7f2f2;
+}
+
+.config {
+    margin: 20px;
+    font-weight: bold;
+    
+}
+
+.config:hover {
+    color: #007bff;
+}
+
+.configure {
+    text-align: center;
+}
+
+.config a {
+    text-decoration: none;
+}
+
+.config button {
+    border: none;
+    background: none;
+}
+
+.config a:hover {
+    color: #007bff;
+}

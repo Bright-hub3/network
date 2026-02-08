@@ -1,0 +1,43 @@
+header {
+    background-color: #f7f2f2;
+}  
+
+body {
+    background-color: #f7f2f2;
+}
+
+h1 {
+    font-weight: bold;
+
+}
+
+p {
+    font-weight: bold;
+    width: 400px;
+}
+
+section {
+    
+    position: relative;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.Tem {
+    /* text-align: center; */
+
+}
+
+section p {
+    /* text-align: center; */
+}
+
+@media (max-width: 768px) {
+    section p {
+        /* display: block; */
+        flex-wrap: wrap;
+        /* flex-direction: column; */
+        width: 100%;
+        text-align: center;
+    }
+}
